@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Tabellone Torneo</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #FAF8F5; /* Colore di sfondo tenue come nell'immagine */
+            margin: 0;
+            padding: 20px;
+        }
+        .tournament-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: stretch;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        .half-bracket {
+            display: flex;
+            width: 40%;
+            justify-content: space-between;
+        }
+        .half-bracket.right {
+            flex-direction: row-reverse;
+        }
+        .round {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            width: 130px;
+        }
+        .round-header {
+            text-align: center;
+            font-size: 11px;
+            font-weight: bold;
+            color: #555;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+        .match {
+            background-color: white;
+            border: 1px solid #E0E0E0;
+            border-radius: 8px;
+            padding: 5px;
+            margin: 5px 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+        .team {
+            display: flex;
+            align-items: center;
+            padding: 4px;
+        }
+        .team:first-child {
+            border-bottom: 1px solid #F0F0F0;
+        }
+        .team input {
+            border: none;
+            outline: none;
+            width: 100%;
+            font-size: 12px;
+            color: #333;
+            background: transparent;
+        }
+        .team input:focus {
+            color: #FF9900; /* Evidenzia in arancione quando scrivi */
+        }
+        .center-stage {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            width: 20%;
+        }
+        .final-logo {
+            font-size: 40px;
+            font-weight: 900;
+            margin-bottom: 30px;
+            text-align: center;
+            color: #111;
+        }
+        .bronze-final {
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="tournament-container">
+        <div class="half-bracket left">
+            <div class="round">
+                <div class="round-header">Round of 32</div>
+                <div class="match"><div class="team"><input type="text" value="A2"></div><div class="team"><input type="text" value="B2"></div></div>
+                <div class="match"><div class="team"><input type="text" value="F1"></div><div class="team"><input type="text" value="C2"></div></div>
+                <div class="match"><div class="team"><input type="text" value="E1"></div><div class="team"><input type="text" value="ABCD"></div></div>
+                <div class="match"><div class="team"><input type="text" value="I1"></div><div class="team"><input type="text" value="CDGH"></div></div>
+                <div class="match"><div class="team"><input type="text" value="K2"></div><div class="team"><input type="text" value="L2"></div></div>
+                <div class="match"><div class="team"><input type="text" value="H1"></div><div class="team"><input type="text" value="J2"></div></div>
+                <div class="match"><div class="team"><input type="text" value="D1"></div><div class="team"><input type="text" value="BEFIJ"></div></div>
+                <div class="match"><div class="team"><input type="text" value="G1"></div><div class="team"><input type="text" value="AEHIJ"></div></div>
+            </div>
+            <div class="round">
+                <div class="round-header">Round of 16</div>
+                <div class="match"><div class="team"><input type="text" placeholder="Vincitore 1"></div><div class="team"><input type="text" placeholder="Vincitore 2"></div></div>
+                <div class="match"><div class="team"><input type="text" placeholder="Vincitore 3"></div><div class="team"><input type="text" placeholder="Vincitore 4"></div></div>
+                <div class="match"><div class="team"><input type="text" placeholder="Vincitore 5"></div><div class="team"><input type="text" placeholder="Vincitore 6"></div></div>
+                <div class="match"><div class="team"><input type="text" placeholder="Vincitore 7"></div><div class="team"><input type="text" placeholder="Vincitore 8"></div></div>
+            </div>
+            <div class="round">
+                <div class="round-header">Quarti</div>
+                <div class="match"><div class="team"><input type="text" placeholder="..."></div><div class="team"><input type="text" placeholder="..."></div></div>
+                <div class="match"><div class="team"><input type="text" placeholder="..."></div><div class="team"><input type="text" placeholder="..."></div></div>
+            </div>
+            <div class="round">
+                <div class="round-header">Semifinali</div>
+                <div class="match"><div class="team"><input type="text" placeholder="..."></div><div class="team"><input type="text" placeholder="..."></div></div>
+            </div>
+        </div>
+
+        <div class="center-stage">
+            <div class="final-logo">CUP 26</div>
+            <div class="round-header" style="color: #FF9900;">FINAL</div>
+            <div class="match" style="width: 150px; border-color: #FF9900;">
+                <div class="team"><input type="text" placeholder="Finalista 1"></div>
+                <div class="team"><input type="text" placeholder="Finalista 2"></div>
+            </div>
+            
+            <div class="bronze-final">
+                <div class="round-header">BRONZE FINAL</div>
+                <div class="match" style="width: 150px;">
+                    <div class="team"><input type="text" placeholder="Terzo Posto 1"></div>
+                    <div class="team"><input type="text" placeholder="Terzo Posto 2"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="half-bracket right">
+            <div class="round">
+                <div class="round-header">Round of 32</div>
+                <div class="match"><div class="team"><input type="text" value="C1"></div><div class="team"><input type="text" value="F2"></div></div>
+                <div class="match"><div class="team"><input type="text" value="E2"></div><div class="team"><input type="text" value="I2"></div></div>
+                <div class="match"><div class="team"><input type="text" value="A1"></div><div class="team"><input type="text" value="CEFHIJ"></div></div>
+                <div class="match"><div class="team"><input type="text" value="L1"></div><div class="team"><input type="text" value="CHIJK"></div></div>
+                <div class="match"><div class="team"><input type="text" value="J1"></div><div class="team"><input type="text" value="H2"></div></div>
+                <div class="match"><div class="team"><input type="text" value="D2"></div><div class="team"><input type="text" value="G2"></div></div>
+                <div class="match"><div class="team"><input type="text" value="B1"></div><div class="team"><input type="text" value="EFGIJ"></div></div>
+                <div class="match"><div class="team"><input type="text" value="K1"></div><div class="team"><input type="text" value="DEFGJ"></div></div>
+            </div>
+            <div class="round">
+                <div class="round-header">Round of 16</div>
+                <div class="match"><div class="team"><input type="text" placeholder="Vincitore 9"></div><div class="team"><input type="text" placeholder="Vincitore 10"></div></div>
+                <div class="match"><div class="team"><input type="text" placeholder="Vincitore 11"></div><div class="team"><input type="text" placeholder="Vincitore 12"></div></div>
+                <div class="match"><div class="team"><input type="text" placeholder="Vincitore 13"></div><div class="team"><input type="text" placeholder="Vincitore 14"></div></div>
+                <div class="match"><div class="team"><input type="text" placeholder="Vincitore 15"></div><div class="team"><input type="text" placeholder="Vincitore 16"></div></div>
+            </div>
+            <div class="round">
+                <div class="round-header">Quarti</div>
+                <div class="match"><div class="team"><input type="text" placeholder="..."></div><div class="team"><input type="text" placeholder="..."></div></div>
+                <div class="match"><div class="team"><input type="text" placeholder="..."></div><div class="team"><input type="text" placeholder="..."></div></div>
+            </div>
+            <div class="round">
+                <div class="round-header">Semifinali</div>
+                <div class="match"><div class="team"><input type="text" placeholder="..."></div><div class="team"><input type="text" placeholder="..."></div></div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
